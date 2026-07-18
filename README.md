@@ -4,10 +4,6 @@ A real-time chat application built with **Spring Boot** and **WebSocket (STOMP o
 
 🔗 **Live Demo:** _[add your deployed link here once hosted]_
 
-## 📸 Preview
-
-_[Add a screenshot or short GIF of the chat app in action here]_
-
 ## ✨ Features
 
 - Real-time bidirectional messaging using WebSocket
