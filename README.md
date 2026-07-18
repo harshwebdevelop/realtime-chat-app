@@ -2,7 +2,7 @@
 
 A real-time chat application built with **Spring Boot** and **WebSocket (STOMP over SockJS)**, allowing multiple users to send and receive messages instantly without refreshing the page.
 
-🔗 **Live Demo:** _[add your deployed link here once hosted]_
+🔗 **Live Demo:** 
 
 ## ✨ Features
 
